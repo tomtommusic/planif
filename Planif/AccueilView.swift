@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - Aujourd'hui : le cours en ce moment, sa planification, la note à ne pas oublier, puis la suite
 
 private enum Ajout: String, Identifiable {
-    case evenement, pratique, activite, groupe
+    case evenement, pratique, activite, groupe, suppleance
     var id: String { rawValue }
 }
 
@@ -98,6 +98,7 @@ struct AccueilView: View {
                 case .pratique: HoraireEditeur(original: HoraireSup(nom: "", debut: max(D.today(), store.data.config.debut), fin: store.data.config.fin))
                 case .activite: ActiviteEditeur(original: nil, groupeInitial: nil)
                 case .groupe: GroupeEditeur(original: nil)
+                case .suppleance: SuppleanceEditeur(date: D.today())
                 }
             }
             .confirmationDialog("Annuler ce cours?", isPresented: Binding(get: { aAnnuler != nil }, set: { if !$0 { aAnnuler = nil } }), titleVisibility: .visible) {
@@ -131,6 +132,7 @@ struct AccueilView: View {
                 Button { ajout = .pratique } label: { Label("Pratique régulière", systemImage: "repeat") }
                 Button { ajout = .activite } label: { Label("Activité", systemImage: "square.stack.3d.up") }
                 Button { ajout = .groupe } label: { Label("Groupe", systemImage: "person.2") }
+                Button { ajout = .suppleance } label: { Label("Suppléance pour aujourd’hui", systemImage: "person.badge.clock") }
             } label: {
                 rond("plus")
             }

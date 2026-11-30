@@ -170,6 +170,7 @@ struct JourDetailSheet: View {
     let date: String
     @State private var cours: CleId?
     @State private var jourCycle: CleId?
+    @State private var suppleance: CleId?
 
     var body: some View {
         let m = store.moteur
@@ -183,6 +184,11 @@ struct JourDetailSheet: View {
                             Spacer()
                             Text("Modifier").font(.subheadline)
                         }
+                    }
+                }
+                Section {
+                    Button { suppleance = CleId(id: date) } label: {
+                        Label(store.data.suppleances[date] == nil ? "Préparer une suppléance" : "Ouvrir la suppléance", systemImage: "person.badge.clock")
                     }
                 }
                 if items.isEmpty {
@@ -204,6 +210,7 @@ struct JourDetailSheet: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("OK") { dismiss() } } }
             .sheet(item: $cours) { CoursSheet(cle: $0.id) }
             .sheet(item: $jourCycle) { JourCycleSheet(date: $0.id) }
+            .sheet(item: $suppleance) { SuppleanceEditeur(date: $0.id) }
         }
         .presentationDetents([.medium, .large])
     }

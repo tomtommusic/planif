@@ -162,6 +162,12 @@ struct AppData: Codable {
     var notes: [String: String]         // même clé
     var horairesSup: [HoraireSup]? = nil
     var notesFaitesOpt: [String]? = nil  // notes dont le rappel a été coché « C'est fait »
+    var suppleancesOpt: [String: PlanSuppleance]? = nil  // date → plan de suppléance
+
+    var suppleances: [String: PlanSuppleance] {
+        get { suppleancesOpt ?? [:] }
+        set { suppleancesOpt = newValue }
+    }
 
     var notesFaites: [String] {
         get { notesFaitesOpt ?? [] }
@@ -217,4 +223,29 @@ enum Stockage {
             try? data.write(to: url, options: .atomic)
         }
     }
+}
+
+
+// MARK: - Planification de suppléance
+
+struct PieceJointe: Codable, Identifiable, Hashable {
+    var id: String = UUID().uuidString
+    var nom: String          // nom du fichier, ex. « exercices.pdf »
+}
+
+struct BlocSuppleance: Codable, Identifiable, Hashable {
+    var id: String = UUID().uuidString
+    var titre: String        // « Période 1 · 8h15–9h30 »
+    var groupe: String = ""  // « 401 · local 112 », vide pour une période libre
+    var texte: String = ""
+    var liens: [String] = []
+    var fichiers: [PieceJointe] = []
+}
+
+struct PlanSuppleance: Codable, Hashable {
+    var date: String
+    var consignes: String = ""
+    var destinataire: String = ""
+    var blocs: [BlocSuppleance] = []
+    var fichiers: [PieceJointe] = []   // pièces jointes générales
 }
