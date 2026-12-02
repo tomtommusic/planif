@@ -157,6 +157,10 @@ struct VuePlanifWidget: View {
                                 Text(D.hm(x.debut)).font(.caption.bold().monospacedDigit())
                                 bande(x).frame(width: 4, height: 12)
                                 Text(nom(x)).font(.caption).lineLimit(1)
+                                if !x.rappel.isEmpty {
+                                    Image(systemName: "note.text").font(.caption2.bold())
+                                        .accessibilityLabel("Note du dernier cours")
+                                }
                             }
                         }
                         Spacer(minLength: 0)
@@ -175,7 +179,9 @@ struct VuePlanifWidget: View {
                         bande(x).frame(width: 4, height: 26)
                         VStack(alignment: .leading, spacing: 1) {
                             Text(nom(x)).font(.subheadline.weight(maintenant ? .heavy : .semibold)).lineLimit(1)
-                            if let s = sousTexte(x, m) { Text(s).font(.caption2).foregroundStyle(.secondary).lineLimit(1) }
+                            if !x.rappel.isEmpty {
+                                Label("Note : " + x.rappel, systemImage: "note.text").font(.caption2.bold()).lineLimit(1)
+                            } else if let s = sousTexte(x, m) { Text(s).font(.caption2).foregroundStyle(.secondary).lineLimit(1) }
                         }
                         Spacer(minLength: 0)
                     }
@@ -239,7 +245,9 @@ struct VuePlanifWidget: View {
                         RoundedRectangle(cornerRadius: 1.5).frame(width: 3, height: 15)
                         Text(nom(x)).font(.headline).lineLimit(1).minimumScaleFactor(0.7)
                     }
-                    if let s = sousTexte(x, m) {
+                    if !x.rappel.isEmpty {
+                        Label("Note : " + x.rappel, systemImage: "note.text").font(.caption2.bold()).lineLimit(1)
+                    } else if let s = sousTexte(x, m) {
                         Text(s).font(.caption2).lineLimit(1).minimumScaleFactor(0.8)
                     }
                     if cur != nil, !x.fin.isEmpty {
@@ -306,9 +314,17 @@ struct VuePlanifWidget: View {
                     bande(x).frame(width: 5, height: 20)
                     Text(nom(x)).font(.headline).lineLimit(1).minimumScaleFactor(0.8)
                 }
-                if let s = sousTexte(x, m) { Text(s).font(.caption).lineLimit(2) }
+                if let s = sousTexte(x, m) { Text(s).font(.caption).lineLimit(x.rappel.isEmpty ? 2 : 1) }
                 if !x.rappel.isEmpty {
-                    Label(x.rappel, systemImage: "note.text").font(.caption.bold()).lineLimit(1)
+                    // Note laissée au cours précédent : les premiers mots, bien visibles.
+                    HStack(alignment: .top, spacing: 4) {
+                        Image(systemName: "note.text")
+                        Text("Note : " + x.rappel).lineLimit(famille == .systemSmall ? 2 : 3)
+                    }
+                    .font(.caption.bold())
+                    .padding(.horizontal, 6).padding(.vertical, 3)
+                    .background(Color.gray.opacity(0.22), in: RoundedRectangle(cornerRadius: 6))
+                    .layoutPriority(1)
                 }
                 Spacer(minLength: 0)
                 if enCours, !x.fin.isEmpty {
