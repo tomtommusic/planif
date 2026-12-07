@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Aujourd’hui</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2e4637}a:hover{color:#1d2e24}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #f3f2ee; font-family: Inter, -apple-system, sans-serif; color: #1f2621; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <header style="background: #2e4637; color: #ffffff; padding: 56px 20px 22px 20px; display: flex; align-items: flex-start; justify-content: space-between">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 13px; font-weight: 600; color: #cfdcc6">Jeudi 19 novembre · Jour 4</span>
+      <h1 style="margin: 0; font-size: 30px; font-weight: 800">Aujourd’hui</h1>
+    </div>
+    <div style="display: flex; gap: 10px">
+      <button aria-label="Ajouter" style="width: 44px; height: 44px; border-radius: 22px; border: 0; background: #46694f; color: #ffffff; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+      </button>
+      <button aria-label="Réglages" style="width: 44px; height: 44px; border-radius: 22px; border: 0; background: #46694f; color: #ffffff; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main style="flex: 1; padding: 16px; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+    <section style="background: #fbfaf7; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08)">
+      <span style="font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: #5c655f">EN CE MOMENT · PÉRIODE 3</span>
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="width: 6px; height: 30px; border-radius: 3px; background: #bf5179"></span>
+        <span style="font-size: 30px; font-weight: 800">401</span>
+        <span style="font-size: 13px; color: #5c655f">Local 112</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 16px; font-weight: 600">Projet covers au choix #2</span>
+        <span style="font-size: 14px; color: #5c655f">Cours 4 sur 8 · Étape : arrangement</span>
+      </div>
+      <div style="height: 8px; background: #e4e2db; border-radius: 4px; overflow: hidden"><div style="width: 38%; height: 8px; background: #2e4637"></div></div>
+      <div style="display: flex; justify-content: space-between; font-size: 12px; color: #5c655f"><span>12h05</span><span>fin 13h10 · encore 40 min</span></div>
+      <div style="display: flex; gap: 8px; margin-top: 4px">
+        <button style="flex: 1; height: 44px; border-radius: 12px; border: 1px solid #d9d7cf; background: #ffffff; font: 600 14px Inter, sans-serif; color: #1f2621">Ajouter une note</button>
+        <button style="flex: 1; height: 44px; border-radius: 12px; border: 1px solid #d9d7cf; background: #ffffff; font: 600 14px Inter, sans-serif; color: #8a2f22">Annuler ce cours</button>
+      </div>
+    </section>
+
+    <section style="background: #fff4e0; border: 1px solid #e8c88f; border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8a5a12" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><path d="M12 3l10 18H2z"></path><path d="M12 10v5M12 18v.5"></path></svg>
+      <span style="font-size: 13px; line-height: 18px; color: #5b3d0c"><b>À vérifier :</b> l’activité « Composition » ne finit plus avant juin pour le groupe 502. <a href="#">Voir</a></span>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: #5c655f">ENSUITE</h2>
+      <div style="background: #fbfaf7; border-radius: 16px; display: flex; flex-direction: column">
+        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #ebe9e2">
+          <span style="width: 48px; font-size: 14px; font-weight: 700">13h10</span>
+          <span style="width: 4px; height: 30px; border-radius: 2px; background: #4a82b5"></span>
+          <div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">501</span><span style="font-size: 12px; color: #5c655f">Improvisation · Cours 2 sur 5</span></div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-bottom: 1px solid #ebe9e2">
+          <span style="width: 48px; font-size: 14px; font-weight: 700">14h50</span>
+          <span style="width: 4px; height: 30px; border-radius: 2px; background: #cf8a2c"></span>
+          <div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">301</span><span style="font-size: 12px; color: #5c655f">Rien de planifié</span></div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 14px">
+          <span style="width: 48px; font-size: 14px; font-weight: 700">16h00</span>
+          <span style="width: 4px; height: 30px; border-radius: 2px; background: #8466b0"></span>
+          <div style="display: flex; flex-direction: column"><span style="font-size: 15px; font-weight: 700">White Wall</span><span style="font-size: 12px; color: #5c655f">Pratiques de bands · local de musique</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav style="margin: 0 14px 28px 14px; height: 70px; background: #ffffff; border-radius: 35px; box-shadow: 0 2px 10px rgba(0,0,0,0.10); display: flex; align-items: center; justify-content: space-around; padding: 0 6px">
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 10px; border-radius: 22px; background: #e7ebe4; text-decoration: none; color: #2e4637; font-size: 11px; font-weight: 700">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>Aujourd’hui</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Agenda</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M3 15h18M9 3v18M15 3v18"></path></svg>Horaire</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>Activités</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M16 14.2c3 .2 5.5 2.3 5.5 5.8"></path></svg>Groupes</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -78,3 +78,8 @@ Pour chaque nouvelle version, augmente **Build** de 1 (cible Planif → General)
 - `Planif/` : les écrans de l'app.
 - `PlanifWidget/` : le widget.
 - `Planif/AnalyseIA.swift` : l'analyse par Apple Intelligence. Si ce fichier bloque la compilation, tu peux le supprimer : l'import utilisera la détection simple.
+
+## Autres dossiers
+
+- `web/` : la version web de Planif (artifact Claude), avec pdf.js dans `web/lib/`.
+- `design/maquettes/` : les maquettes de la nouvelle disposition (canevas Claude Design).

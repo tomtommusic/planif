@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Horaire</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#2e4637}a:hover{color:#1d2e24}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #f3f2ee; font-family: Inter, -apple-system, sans-serif; color: #1f2621; display: flex; flex-direction: column; position: relative; overflow: hidden">
+  <header style="background: #2e4637; color: #ffffff; padding: 56px 20px 22px 20px; display: flex; align-items: flex-start; justify-content: space-between">
+    <div style="display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 13px; font-weight: 600; color: #cfdcc6">Tout ce qui revient, au même endroit</span>
+      <h1 style="margin: 0; font-size: 30px; font-weight: 800">Horaire</h1>
+    </div>
+    <div style="display: flex; gap: 10px">
+      <button aria-label="Ajouter" style="width: 44px; height: 44px; border-radius: 22px; border: 0; background: #46694f; color: #ffffff; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+      </button>
+      <button aria-label="Réglages" style="width: 44px; height: 44px; border-radius: 22px; border: 0; background: #46694f; color: #ffffff; display: flex; align-items: center; justify-content: center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main style="flex: 1; padding: 16px; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: #5c655f">MA SEMAINE DE COURS</h2>
+      <div style="background: #fbfaf7; border-radius: 16px; overflow: hidden">
+      <a href="#" style="display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: #1f2621; border-bottom: 1px solid #ebe9e2">
+        <span style="width: 40px; height: 40px; border-radius: 12px; background: #e2ecd6; color: #2e4637; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M3 15h18M9 3v18M15 3v18"></path></svg></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Grille du cycle</span><span style="font-size: 12px; color: #5c655f">9 jours · 32 périodes placées sur 54</span><span style="display: grid; grid-template-columns: repeat(9, 1fr); gap: 2px; margin-top: 6px"><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #cf8a2c"></span><span style="height: 8px; border-radius: 2px; background: #4a82b5"></span><span style="height: 8px; border-radius: 2px; background: #bf5179"></span><span style="height: 8px; border-radius: 2px; background: #d9d7cf"></span></span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a827c" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="#" style="display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: #1f2621; border-bottom: 1px solid #ebe9e2">
+        <span style="width: 40px; height: 40px; border-radius: 12px; background: #e2ecd6; color: #2e4637; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Périodes et heures</span><span style="font-size: 12px; color: #5c655f">6 périodes, dîner compris</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a827c" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+      </div>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: #5c655f">ANNÉE SCOLAIRE</h2>
+      <div style="background: #fbfaf7; border-radius: 16px; overflow: hidden">
+      <a href="#" style="display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: #1f2621; border-bottom: 1px solid #ebe9e2">
+        <span style="width: 40px; height: 40px; border-radius: 12px; background: #e2ecd6; color: #2e4637; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Cycle, pédagos et congés</span><span style="font-size: 12px; color: #5c655f">25 août au 21 juin · 21 pédagos · 21 congés</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a827c" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="#" style="display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: #1f2621; border-bottom: 1px solid #ebe9e2">
+        <span style="width: 40px; height: 40px; border-radius: 12px; background: #e2ecd6; color: #2e4637; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"></path><path d="M14 3v6h6M9 14h6M9 17h4"></path></svg></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Importer le calendrier scolaire</span><span style="font-size: 12px; color: #5c655f">PDF ou photo : les dates se placent toutes seules</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a827c" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+      </div>
+    </section>
+    <section style="display: flex; flex-direction: column; gap: 6px">
+      <h2 style="margin: 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: #5c655f">EN DEHORS DE LA GRILLE</h2>
+      <div style="background: #fbfaf7; border-radius: 16px; overflow: hidden">
+      <a href="#" style="display: flex; align-items: center; gap: 14px; padding: 14px; text-decoration: none; color: #1f2621; border-bottom: 1px solid #ebe9e2">
+        <span style="width: 40px; height: 40px; border-radius: 12px; background: #e2ecd6; color: #2e4637; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 2l4 4-4 4"></path><path d="M3 11V9a3 3 0 0 1 3-3h15"></path><path d="M7 22l-4-4 4-4"></path><path d="M21 13v2a3 3 0 0 1-3 3H3"></path></svg></span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Horaires réguliers</span><span style="font-size: 12px; color: #5c655f">Pratiques de bands · mer. et jeu. 16h00</span></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7a827c" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+      <a href="#" style="display: flex; align-items: center; gap: 10px; padding: 14px; text-decoration: none; color: #2e4637; font-size: 14px; font-weight: 700">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Nouvel horaire régulier</a>
+      </div>
+    </section>
+  </main>
+
+  <nav style="margin: 0 14px 28px 14px; height: 70px; background: #ffffff; border-radius: 35px; box-shadow: 0 2px 10px rgba(0,0,0,0.10); display: flex; align-items: center; justify-content: space-around; padding: 0 6px">
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>Aujourd’hui</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Agenda</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 10px; border-radius: 22px; background: #e7ebe4; text-decoration: none; color: #2e4637; font-size: 11px; font-weight: 700">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M3 15h18M9 3v18M15 3v18"></path></svg>Horaire</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>Activités</a>
+    <a href="#" style="display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 8px 6px; text-decoration: none; color: #1f2621; font-size: 11px; font-weight: 600">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M16 14.2c3 .2 5.5 2.3 5.5 5.8"></path></svg>Groupes</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
